@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "PDF Canvas Extractor",
+  "version": "1.0",
+  "description": "Extrai páginas de visualizadores de PDF em canvas via rolagem automática.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

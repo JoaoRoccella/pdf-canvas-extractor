@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 220px;
+      font-family: Arial, sans-serif;
+      padding: 12px;
+      margin: 0;
+    }
+    h3 {
+      margin-top: 0;
+      font-size: 14px;
+      color: #333;
+    }
+    label {
+      font-size: 12px;
+      color: #666;
+      display: block;
+      margin-bottom: 4px;
+    }
+    input {
+      width: 100%;
+      padding: 6px;
+      margin-bottom: 12px;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      width: 100%;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 8px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    #status {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #28a745;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h3>Capturador de PDF</h3>
+  <label for="delay">Pausa de renderização (ms):</label>
+  <input type="number" id="delay" value="1500" step="100" min="500">
+  
+  <button id="btnStart">Iniciar Download</button>
+  <div id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
